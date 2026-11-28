@@ -74,7 +74,7 @@ async function setupAndSeed() {
         content VARCHAR(500) NOT NULL,
         details TEXT,
         created_at TIMESTAMP DEFAULT (CURRENT_TIMESTAMP AT TIME ZONE 'Asia/Shanghai'),
-        CONSTRAINT check_date_range CHECK (date >= '2025-01-01' AND date <= '2025-12-31'),
+        CONSTRAINT check_date_range CHECK (date >= '2025-01-01' AND date <= '2035-12-31'),
         CONSTRAINT check_content_not_empty CHECK (content <> ''),
         CONSTRAINT check_content_len CHECK (char_length(content) <= 500)
       );
