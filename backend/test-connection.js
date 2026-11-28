@@ -55,16 +55,20 @@ async function testConnection() {
       console.log(`\n📊 当前记录数: ${stats.rows[0].count}`);
       
       if (stats.rows[0].count > 0) {
-        // 显示最近5条记录
+        // 显示最近5条记录（3NF 联表）
         const recent = await client.query(`
-          SELECT id, date, type, troupe, city FROM events 
-          ORDER BY id DESC 
+          SELECT e.id, e.date, et.name AS type, t.name AS troupe, c.name AS city, e.content
+          FROM events e
+          JOIN event_types et ON e.type_id = et.id
+          JOIN troupes t ON e.troupe_id = t.id
+          JOIN cities c ON e.city_id = c.id
+          ORDER BY e.id DESC
           LIMIT 5
         `);
         
         console.log('\n📝 最近5条记录:');
         for (const row of recent.rows) {
-          console.log(`   [${row.id}] ${row.date} - ${row.troupe} (${row.type}) - ${row.city}`);
+          console.log(`   [${row.id}] ${row.date} - ${row.troupe} (${row.type}) - ${row.city} - ${row.content}`);
         }
       }
       
