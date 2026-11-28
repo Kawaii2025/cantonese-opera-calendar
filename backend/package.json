@@ -15,7 +15,8 @@
     "init": "node init.js",
     "clear": "node clear.js",
     "manage": "node manage.js",
-    "import": "node import-json.js"
+    "import": "node import-json.js",
+    "test:safety": "node verify-import-safety.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
