@@ -1,0 +1,29 @@
+[
+  {
+    "date": "2026-12-25",
+    "type": "evening",
+    "troupe": "广州团",
+    "city": "吴川",
+    "location": "吴川海滨街",
+    "content": "《梨花情》",
+    "details": "20:00 主演：陈振江、陈韵玲、莫燕云、卢文斌"
+  },
+  {
+    "date": "2027-01-23",
+    "type": "afternoon",
+    "troupe": "广州团",
+    "city": "广州",
+    "location": "江南大戏院",
+    "content": "《三气周瑜》",
+    "details": "13:00 主演：梁兆明、莫燕云"
+  },
+  {
+    "date": "2027-01-23",
+    "type": "evening",
+    "troupe": "广州团",
+    "city": "广州",
+    "location": "江南大戏院",
+    "content": "《帝女花》",
+    "details": "19:30 主演：梁兆明、莫燕云"
+  }
+]

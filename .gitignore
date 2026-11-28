@@ -25,3 +25,7 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
+
+# Import payloads (real event data lives in the DB; only the example template is tracked)
+backend/imports/*.json
+!backend/imports/example-events.json
