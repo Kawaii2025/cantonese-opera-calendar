@@ -14,7 +14,8 @@
     "test-connection": "node test-connection.js",
     "init": "node init.js",
     "clear": "node clear.js",
-    "manage": "node manage.js"
+    "manage": "node manage.js",
+    "import": "node import-json.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
